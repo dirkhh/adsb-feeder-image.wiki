@@ -56,17 +56,15 @@ If you want to upgrade your hardware parts to something better, then consider th
 
 For our setup we will use this minimal configuration. Feel free to use different components as per the list above: the setup instructions will be the same:
 
-
-![alt_text](images/image1.png "image_tooltip")
+<img align="left" width="276" alt="Components" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/9e5fcbb8-3c6b-45fe-b989-102e1c4d985c">
                          
-
-
 * Libre Computer Le Potato SBC
 * SanDisk Ultra 32 Gb SD card
 * CanaKit micro-USB power supply
 * No-name SDR
 * No-name 1090 MHz “rubber duck” antenna
 
+<br clear="left">
 
 ## Setup
 
@@ -76,36 +74,29 @@ For our setup we will use this minimal configuration. Feel free to use different
 The following steps are all performed using your PC or Mac machine. The photos/images will show how it’s done on a Mac, and it’s very similar in Windows:
 
 
-1. Place the micro-SD into the SD card writer and connect it to the computer. Verify that your computer can “see” the SD card \
+1. Place the micro-SD into the SD card writer and connect it to the computer. Verify that your computer can “see” the SD card
 
 
-
-![alt_text](images/image2.png "image_tooltip")
+<img width="140" alt="SD card in card reader" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/79d70462-1b86-458b-b1f6-9b07b5ce817c">
+<img width="116" alt="Screenshot showing an unnamed card" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/7e0dd1f6-abf0-4b59-b6de-a14ecb86b541">
 
 2. We will use **Raspberry Pi Imager** to write the OS to the SD card, you can download it to your computer from here: [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 3. Download the appropriate ADSB Feeder Image to your PC - pick the version that is appropriate for your SBC here: [https://github.com/dirkhh/adsb-feeder-image/releases/latest](https://github.com/dirkhh/adsb-feeder-image/releases/latest)
 
 	
+<img align="left" width="224" alt="Screenshot 2023-06-17 at 12 18 45" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/2f3bd758-c130-47bc-8ee3-d45cfec28593">
 
 In my case, I’ll pick the `adsb-feeder-lepotato-...img.xz` file
 
-
+<br clear="left">
 
 4. Start **Raspberry Pi Imager** and:
-    1. Click **Choose OS**, scroll to the bottom and click **Use custom**. Then select the  `adsb-feeder….img.xz` file you downloaded in step 3. \
-
-
-![alt_text](images/image3.png "image_tooltip")
-
+    1. Click **Choose OS**, scroll to the bottom and click **Use custom**. Then select the `adsb-feeder….img.xz` file you downloaded in step 3. 
+<img width="349" alt="Screenshot 2023-06-17 at 12 18 56" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/c08cc7c8-2509-4d81-8c8b-b22a4a235d75"><br clear="left">
     2. Back on the initial screen, click **Choose Storage** and select the SD card you inserted. **DOUBLE CHECK THAT YOU SELECTED THE CORRECT VOLUME AS IT WILL BE ERASED/OVERWRITTEN IN THE NEXT STEPS.**
-    3. Click the **cogwheel icon** and set the following options. (**Don’t set the hostname**). Use Username “pi” for consistency and pick your own password. Make sure to enable “Configure Wireless LAN”, and preset your SSID and Wifi password
-
-        
-
-
-![alt_text](images/image4.png "image_tooltip")
-
-
+    3. Click the **cogwheel icon** and set the following options. (**Don’t set the hostname**). Use Username “pi” for consistency and pick your own password. If needed, enable “Configure Wireless LAN”, and preset your SSID and Wifi password (**only supported on Raspberry Pi images**)
+<img align="center" width="237" alt="Screenshot 2023-06-17 at 12 19 06" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/a9de4a42-5d7f-44d4-887e-bf187d7a9f4f">
+<br clear="left">
     4. Now click **Write** and read/follow the subsequent dialog. The image will be written to the SD card, and it will verify that it was written error-free.
     5. If all was written correctly, a dialog box will show that you can remove the SD card. Please do so
 
@@ -115,32 +106,18 @@ In my case, I’ll pick the `adsb-feeder-lepotato-...img.xz` file
 
 
 1. First place the SD card into the slot of the SBC. Note - for most SBCs, insert the SD card upside down:
-
-	
-
-	
-
-	
-
-	
-
-![alt_text](images/image5.png "image_tooltip")
-
-	SD card inserted with the label facing down
-
-
-
+<img align="left" width="172" alt="SD card inserted with the label facing down" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/b274b5a0-fcc6-49d8-ac92-ee89dbd331ea">
+SD card inserted with the label facing down
+<br clear="left">
 2. Connect the antenna to the SDR and insert the SDR into any of the open USB slots
 3. Finally, connect the power supply to the micro-USB slot and power up your SBC. The LED lights should be on now.
 4. Wait a few minutes for the SBC to complete it’s initial boot cycle
 
-    
+   
+<img width="214" alt="running hardware" src="https://github.com/dirkhh/adsb-feeder-image/assets/237471/a7aa6d58-9770-41c2-a056-4a872a26ce73">
+<br clear="left">
 
-
-
-
-
-### Step 3: software setup of your SB C
+### Step 3: software setup of your SBC
 
 
 
