@@ -1,31 +1,3 @@
-<!-----
-
-You have some errors, warnings, or alerts. If you are using reckless mode, turn it off to see inline alerts.
-* ERRORs: 0
-* WARNINGs: 0
-* ALERTS: 5
-
-Conversion time: 3.193 seconds.
-
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
-Conversion notes:
-
-* Docs to Markdown version 1.0β34
-* Sat Jun 17 2023 12:00:44 GMT-0700 (PDT)
-* Source doc: Copy of IDIOTS GUIDE TO BUILDING YOUR OWN AIRCRAFT DATA RECEIVER
-* This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server. NOTE: Images in exported zip file from Google Docs may not appear in  the same order as they do in your doc. Please check the images!
-
------>
-
-# QUICKEST WAY TO BUILD YOUR AIRCRAFT RECEPTION STATION
-
 This document was created by @kx1t and slightly edited by @dirkhh
 
 ## Introduction
