@@ -1,6 +1,6 @@
 In no particular order
-* UAT978 support (with multi dongle select)
+* [in 0.9.2] UAT978 support (with multi dongle select)
+* [in 0.9.2] Container update
+* [in 0.9.2] Base app update
 * Portainer setup UI
 * VRS (with setup UI)
-* Container update
-* Base app update
