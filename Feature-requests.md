@@ -5,3 +5,4 @@ In no particular order
 * [in next]  Add Zerotier support
 * Portainer setup UI
 * VRS (with setup UI)
+* Ability to disable parts of expert mode that easily allow root access
