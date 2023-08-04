@@ -6,5 +6,6 @@ In no particular order
 * [in 0.10.1] Ability to disable parts of expert mode that easily allow root access
 * [in 0.11.0] Ability to add additional configuration options for Ultrafeeder
 * Dark Mode
+* a way to review logs (System and logs from the various aggregators) from the web interface
 * Portainer setup UI
 * VRS (with setup UI)
