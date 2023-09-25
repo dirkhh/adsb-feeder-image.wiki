@@ -1,0 +1,1 @@
+The main project website includes an [FAQ page](https://adsb.im/faq)
